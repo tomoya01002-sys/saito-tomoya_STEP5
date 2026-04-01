@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <title>課題５</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>課題5</h1>
+
+<section>
+  <h2>① 入力表示</h2>
+  <input type="text" id="inputText" placeholder="テキストを入力">
+  <button id="displayBtn">表示</button>
+  <p id="error" class="error"></p>
+  <div id="displayArea" class="box"></div>
+</section>
+
+<section>
+  <h2>② 背景色変更</h2>
+  <button id="colorBtn">背景色変更</button>
+</section>
+
+<section>
+  <h2>③ ハイライト切替</h2>
+  <button id="highlightBtn">ハイライト切替</button>
+</section>
+
+<section>
+  <h2>④ テーブル追加</h2>
+  <button id="addBtn">追加</button>
+  <p id="countText">追加回数: 0</p>
+
+  <table>
+    <thead>
+      <tr>
+        <th>テキスト</th>
+        <th>操作</th>
+      </tr>
+    </thead>
+    <tbody id="tableBody"></tbody>
+  </table>
+</section>
+
+<section>
+  <h2>⑤ ループ表示</h2>
+  <button id="loopBtn">コンソール出力</button>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
